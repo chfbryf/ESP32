@@ -1,0 +1,31 @@
+# IDE settings
+.settings/
+.theia/
+.idea/
+.vscode/
+.devcontainer/
+.clangd/
+.clangd
+
+# Build outputs
+Debug/
+Release/
+build/
+cmake-build-*/
+
+# Compiled objects
+*.o
+*.d
+*.out
+*.map
+*.elf
+*.bin
+*.hex
+
+# IDE artifacts
+*.opt
+*.genlibs
+compile_commands.json
+
+# Temporary files
+Untitled.txt
